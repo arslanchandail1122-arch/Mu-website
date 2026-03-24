@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Save Children – Disease Awareness</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #2e86de;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #2e86de;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Save Children – Disease Awareness</h1>
+    <p>Every child deserves a healthy life</p>
+</header>
+
+<section>
+    <h2>About the Disease</h2>
+    <p>
+        Many children around the world suffer from diseases due to poor hygiene,
+        lack of nutrition, and limited medical care. These diseases can become
+        serious if not treated on time. Proper healthcare and clean surroundings
+        are very important for children’s health.
+    </p>
+</section>
+
+<section>
+    <h2>Causes</h2>
+    <ul>
+        <li>Poor hygiene</li>
+        <li>Lack of clean water</li>
+        <li>Malnutrition</li>
+        <li>Unclean environment</li>
+        <li>Lack of medical facilities</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Prevention</h2>
+    <ul>
+        <li>Wash hands regularly</li>
+        <li>Eat healthy food</li>
+        <li>Drink clean water</li>
+        <li>Keep surroundings clean</li>
+        <li>Regular doctor checkups</li>
+    </ul>
+</section>
+
+<section>
+    <h2>People Awareness</h2>
+    <p>
+        Awareness is very important to protect children from diseases. People
+        should learn about symptoms and prevention. By spreading awareness,
+        we can save lives and build a healthier future.
+    </p>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Together, we can make a difference. Small steps like cleanliness,
+        healthy habits, and awareness can help protect children and give
+        them a better life.
+    </p>
+</section>
+
+</body>
+</html>
